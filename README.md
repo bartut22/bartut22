@@ -1,6 +1,6 @@
 ## Hi there 👋 I'm Bartu (bar-two) Tunctan
 
-I'll be starting school at Rice University next fall to pursue Computer Science. I'm passionate about coding, and I'm most proficient in JavaScript (React/React Native to be specific). During my studies, I plan to create solutions for reducing car dependency in America while connecting coding to my other interests: exercise science, music, and math.
+I'll be starting school at Rice University this fall to pursue Computer Science. I'm passionate about coding, and I'm most proficient in JavaScript (React/React Native to be specific). I'm interested in math, music, exercise science, and urban planning. I'd love to connect with you and learn more about your experience!
 
 **Currently working on**
 SightReed: a Next.js web app with free, unlimited sight-reading practice for musicians.
@@ -17,7 +17,11 @@ SightReed: a Next.js web app with free, unlimited sight-reading practice for mus
 
 **Contact**
 
-You can contact me on Discord-- my handle is @avocado5182 
+LinkedIn
+https://www.linkedin.com/in/bartu-tunctan/
+
+Discord
+@avocado5182
 
 <hr>
 
